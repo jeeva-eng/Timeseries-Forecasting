@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.h5
+*.log
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+models/leaderboard.csv
+models/leaderboard.json
+data/*.xlsx
+.ipynb_checkpoints/
